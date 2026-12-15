@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE settings SYSTEM "../../../lib/pkp/dtd/pluginSettings.dtd">
+<settings>
+    <setting type="string">
+        <name>sintaId</name>
+        <value></value>
+    </setting>
+    <setting type="int">
+        <name>cacheHours</name>
+        <value>6</value>
+    </setting>
+    <setting type="string">
+        <name>templateStyle</name>
+        <value>accreditation</value>
+    </setting>
+</settings>

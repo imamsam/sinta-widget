@@ -1,0 +1,85 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: SintaWidget 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_US\n"
+
+msgid "plugins.block.sintaWidget.displayName"
+msgstr "SINTA Journal Widget"
+
+msgid "plugins.block.sintaWidget.description"
+msgstr "Displays dynamic journal information retrieved from the public SINTA journal profile."
+
+msgid "plugins.block.sintaWidget.citations"
+msgstr "Google Citations"
+
+msgid "plugins.block.sintaWidget.viewSinta"
+msgstr "View SINTA Profile"
+
+msgid "plugins.block.sintaWidget.cachedNotice"
+msgstr "Showing the last cached SINTA data."
+
+msgid "plugins.block.sintaWidget.unavailableTitle"
+msgstr "SINTA data unavailable"
+
+msgid "plugins.block.sintaWidget.unavailableText"
+msgstr "The widget could not retrieve the journal profile at this time."
+
+msgid "plugins.block.sintaWidget.settings.description"
+msgstr "Configure the SINTA journal profile used by this journal's sidebar widget."
+
+msgid "plugins.block.sintaWidget.settings.sintaId"
+msgstr "SINTA Journal ID"
+
+msgid "plugins.block.sintaWidget.settings.sintaIdDescription"
+msgstr "Enter only the numeric ID from the SINTA journal profile URL, for example 292."
+
+msgid "plugins.block.sintaWidget.settings.sintaId.invalid"
+msgstr "Enter a numeric SINTA Journal ID."
+
+msgid "plugins.block.sintaWidget.settings.cacheHours"
+msgstr "Cache duration"
+
+msgid "plugins.block.sintaWidget.settings.cacheHours.required"
+msgstr "Select a cache duration."
+
+msgid "plugins.block.sintaWidget.settings.cacheHoursDescription"
+msgstr "The plugin uses cached data to avoid requesting SINTA on every page view."
+
+msgid "plugins.block.sintaWidget.settings.hours"
+msgstr "hours"
+
+msgid "plugins.block.sintaWidget.settings.templateStyle"
+msgstr "Widget template"
+
+msgid "plugins.block.sintaWidget.settings.templateStyleDescription"
+msgstr "Choose the public frontend layout for this journal's SINTA Widget."
+
+msgid "plugins.block.sintaWidget.settings.templateStyle.required"
+msgstr "Choose a widget template."
+
+msgid "plugins.block.sintaWidget.settings.templateStyle.accreditation"
+msgstr "Accreditation card"
+
+msgid "plugins.block.sintaWidget.settings.templateStyle.compact"
+msgstr "Compact card"
+
+msgid "plugins.block.sintaWidget.settings.templateStyle.horizontal"
+msgstr "Horizontal accreditation card"
+
+msgid "plugins.block.sintaWidget.settings.templateStyle.vertical"
+msgstr "Vertical accreditation card"
+
+msgid "plugins.block.sintaWidget.currentAccreditation"
+msgstr "Current Accreditation"
+
+msgid "plugins.block.sintaWidget.poweredBy"
+msgstr "View SINTA profile"
+
+msgid "plugins.block.sintaWidget.poweredByAlankar"
+msgstr "Powered by"
+
+msgid "plugins.block.sintaWidget.settings.scrapeNote"
+msgstr "Data is retrieved from the third-party Anycast SINTA API and cached in OJS."

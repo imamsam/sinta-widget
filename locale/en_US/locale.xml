@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE locale SYSTEM "../../../../../lib/pkp/dtd/locale.dtd">
+<locale name="en_US" full_name="U.S. English">
+    <message key="plugins.block.sintaWidget.displayName">SINTA Journal Widget</message>
+    <message key="plugins.block.sintaWidget.description">Displays dynamic journal information retrieved from the public SINTA journal profile.</message>
+    <message key="plugins.block.sintaWidget.citations">Google Citations</message>
+    <message key="plugins.block.sintaWidget.viewSinta">View SINTA profile</message>
+    <message key="plugins.block.sintaWidget.cachedNotice">Showing the last cached SINTA data.</message>
+    <message key="plugins.block.sintaWidget.unavailableTitle">SINTA data unavailable</message>
+    <message key="plugins.block.sintaWidget.unavailableText">The widget could not retrieve the journal profile at this time.</message>
+    <message key="plugins.block.sintaWidget.currentAccreditation">Current Accreditation</message>
+    <message key="plugins.block.sintaWidget.poweredBy">View SINTA profile</message>
+    <message key="plugins.block.sintaWidget.poweredByAlankar">Powered by</message>
+    <message key="plugins.block.sintaWidget.settings.description">Configure the SINTA journal profile used by this journal's sidebar widget.</message>
+    <message key="plugins.block.sintaWidget.settings.sintaId">SINTA Journal ID</message>
+    <message key="plugins.block.sintaWidget.settings.sintaIdDescription">Enter only the numeric ID from the SINTA journal profile URL, for example 292.</message>
+    <message key="plugins.block.sintaWidget.settings.sintaId.invalid">Enter a numeric SINTA Journal ID.</message>
+    <message key="plugins.block.sintaWidget.settings.cacheHours">Cache duration</message>
+    <message key="plugins.block.sintaWidget.settings.cacheHours.required">Select a cache duration.</message>
+    <message key="plugins.block.sintaWidget.settings.cacheHoursDescription">The plugin uses cached data to avoid requesting SINTA on every page view.</message>
+    <message key="plugins.block.sintaWidget.settings.hours">hours</message>
+    <message key="plugins.block.sintaWidget.settings.templateStyle">Widget template</message>
+    <message key="plugins.block.sintaWidget.settings.templateStyleDescription">Choose the public frontend layout for this journal's SINTA Widget.</message>
+    <message key="plugins.block.sintaWidget.settings.templateStyle.required">Choose a widget template.</message>
+    <message key="plugins.block.sintaWidget.settings.templateStyle.accreditation">Accreditation card</message>
+    <message key="plugins.block.sintaWidget.settings.templateStyle.compact">Compact card</message>
+    <message key="plugins.block.sintaWidget.settings.templateStyle.horizontal">Horizontal accreditation card</message>
+    <message key="plugins.block.sintaWidget.settings.templateStyle.vertical">Vertical accreditation card</message>
+    <message key="plugins.block.sintaWidget.settings.scrapeNote">Data is retrieved from the third-party Anycast SINTA API and cached in OJS.</message>
+</locale>

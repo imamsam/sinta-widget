@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE locale SYSTEM "../../../../../lib/pkp/dtd/locale.dtd">
+<locale name="id_ID" full_name="Bahasa Indonesia">
+    <message key="plugins.block.sintaWidget.displayName">Widget Jurnal SINTA</message>
+    <message key="plugins.block.sintaWidget.description">Menampilkan informasi jurnal secara dinamis dari halaman profil jurnal SINTA publik.</message>
+    <message key="plugins.block.sintaWidget.citations">Google Citations</message>
+    <message key="plugins.block.sintaWidget.viewSinta">Lihat profil SINTA</message>
+    <message key="plugins.block.sintaWidget.cachedNotice">Menampilkan data SINTA dari cache terakhir.</message>
+    <message key="plugins.block.sintaWidget.unavailableTitle">Data SINTA tidak tersedia</message>
+    <message key="plugins.block.sintaWidget.unavailableText">Widget tidak dapat mengambil profil jurnal saat ini.</message>
+    <message key="plugins.block.sintaWidget.currentAccreditation">Akreditasi Saat Ini</message>
+    <message key="plugins.block.sintaWidget.poweredBy">Lihat profil SINTA</message>
+    <message key="plugins.block.sintaWidget.poweredByAlankar">Didukung oleh</message>
+    <message key="plugins.block.sintaWidget.settings.description">Atur profil jurnal SINTA yang digunakan oleh widget sidebar jurnal ini.</message>
+    <message key="plugins.block.sintaWidget.settings.sintaId">ID Jurnal SINTA</message>
+    <message key="plugins.block.sintaWidget.settings.sintaIdDescription">Masukkan hanya ID angka dari URL profil jurnal SINTA, misalnya 292.</message>
+    <message key="plugins.block.sintaWidget.settings.sintaId.invalid">Masukkan ID Jurnal SINTA berupa angka.</message>
+    <message key="plugins.block.sintaWidget.settings.cacheHours">Durasi cache</message>
+    <message key="plugins.block.sintaWidget.settings.cacheHours.required">Pilih durasi cache.</message>
+    <message key="plugins.block.sintaWidget.settings.cacheHoursDescription">Plugin menggunakan cache agar tidak meminta data ke SINTA pada setiap halaman dibuka.</message>
+    <message key="plugins.block.sintaWidget.settings.hours">jam</message>
+    <message key="plugins.block.sintaWidget.settings.templateStyle">Template widget</message>
+    <message key="plugins.block.sintaWidget.settings.templateStyleDescription">Pilih tata letak frontend publik untuk Widget SINTA jurnal ini.</message>
+    <message key="plugins.block.sintaWidget.settings.templateStyle.required">Pilih template widget.</message>
+    <message key="plugins.block.sintaWidget.settings.templateStyle.accreditation">Kartu akreditasi</message>
+    <message key="plugins.block.sintaWidget.settings.templateStyle.compact">Kartu ringkas</message>
+    <message key="plugins.block.sintaWidget.settings.templateStyle.horizontal">Kartu akreditasi horizontal</message>
+    <message key="plugins.block.sintaWidget.settings.templateStyle.vertical">Kartu akreditasi vertikal</message>
+    <message key="plugins.block.sintaWidget.settings.scrapeNote">Data diambil dari API SINTA pihak ketiga Anycast dan disimpan dalam cache OJS.</message>
+</locale>
