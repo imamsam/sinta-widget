@@ -18,7 +18,8 @@ class SintaWidgetBlockPlugin extends BlockPlugin {
         if (method_exists($this, 'getTemplateResource')) {
             return $this->getTemplateResource($template);
         }
-        return $this->getTemplateResourceName() . ':' . $template;
+        // OJS 3.1 registers the plugin directory rather than its templates directory.
+        return $this->getTemplateResourceName() . ':templates/' . $template;
     }
     /**
      * Install journal-specific defaults when a journal is created.
@@ -163,6 +164,6 @@ class SintaWidgetBlockPlugin extends BlockPlugin {
             'sintaWidgetLogoUrl' => rtrim($request->getBaseUrl(), '/') . '/plugins/blocks/sintaWidget/sinta.png',
         ));
 
-        return parent::getContents($templateMgr, $request);
+        return $templateMgr->fetch($this->getSintaWidgetTemplateResource($this->getBlockTemplateFilename()));
     }
 }
