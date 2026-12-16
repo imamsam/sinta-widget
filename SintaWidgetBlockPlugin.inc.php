@@ -160,7 +160,7 @@ class SintaWidgetBlockPlugin extends BlockPlugin {
             'sintaWidgetRankNumber' => $rankNumber,
             'sintaWidgetRankLabel' => $rankLabel,
             'sintaWidgetAffiliation' => $affiliation,
-            'sintaWidgetCssUrl' => rtrim($request->getBaseUrl(), '/') . '/plugins/blocks/sintaWidget/css/sinta-widget.css?v=9',
+            'sintaWidgetCssUrl' => rtrim($request->getBaseUrl(), '/') . '/plugins/blocks/sintaWidget/css/sinta-widget.css?v=10',
             'sintaWidgetLogoUrl' => rtrim($request->getBaseUrl(), '/') . '/plugins/blocks/sintaWidget/sinta.png',
         ));
 
